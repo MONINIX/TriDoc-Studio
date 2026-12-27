@@ -1,0 +1,14 @@
+{
+  "id": "D017",
+  "date_reception": "2026-12-20",
+  "provenance": "Scolarité",
+  "source": "transcription",
+  "texte_brut": "CONVOCATION\nPièce à fournir : attestation de scolarité\nNom et prénom : Salma Exemple\nCode Massar : M000000017\nFilière : GLSID\nAnnée universitaire : 2026-2027",
+  "champs": {
+    "nom": "Salma Exemple",
+    "code_massar": "M000000017",
+    "filiere": "GLSID",
+    "annee_universitaire": "2026-2027"
+  },
+  "alertes": []
+}

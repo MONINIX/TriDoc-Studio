@@ -1,0 +1,74 @@
+# Documents importés, originaux, journaux et sorties locales
+/espace_local/
+/exports/
+/rendus/
+/video/
+/perso-*.csv
+/demo-*.csv
+/essai-*.csv
+
+# Le Studio lit ces trois fichiers au démarrage. Les corrections CLI
+# (historique.json) et les lots OCR restent sur le poste de chacun.
+/etat/*
+!/etat/demo/
+!/etat/essai/
+/etat/*/*
+!/etat/demo/fiches.json
+!/etat/demo/historique_initial.json
+!/etat/essai/fiches.json
+
+# Seuls les exemples fictifs des deux lots sont partagés.
+/data/*
+!/data/demo/
+!/data/essai/
+/data/*/*
+!/data/*/lot.csv
+!/data/*/reference.csv
+!/data/demo/D00[1-9].txt
+!/data/demo/D00[1-9].png
+!/data/demo/D0[12][0-9].txt
+!/data/demo/D0[12][0-9].png
+!/data/demo/D030.txt
+!/data/demo/D030.png
+!/data/essai/D00[1-3].txt
+!/data/essai/D017.txt
+!/data/essai/X001.txt
+
+# Python, environnements virtuels et outils de développement
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+htmlcov/
+build/
+dist/
+*.egg-info/
+
+# Configuration locale et clés
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+/.aws/
+/.codex/
+
+# Éditeurs, système et fichiers temporaires
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+*.tmp
+*.log
+*.zip

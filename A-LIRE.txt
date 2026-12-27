@@ -1,0 +1,32 @@
+TriDoc Studio  •  Issam et Oussama
+==================================
+
+Dans ce dossier, lancer python3 studio.py. Garder le terminal ouvert.
+Utiliser l’adresse affichée. Au premier accès, le navigateur affiche la démonstration.
+Le bouton Importer est en haut à droite et fonctionne depuis les trois lots.
+La liste en haut à gauche permet de retrouver Mes documents.
+
+Démo conseillée (90 secondes)
+  0–20 s   Importer > Fichiers. Sélectionner data/demo/D001.txt
+           puis cliquer sur Importer et analyser. Relire les champs et vérifier.
+ 20–45 s   Démonstration > D017. Activer Lecture en contexte.
+           Montrer les 3 points contre 3, puis 3 contre 0.
+           La correction fournie est déjà conservée. Marquer comme vérifié.
+ 45–65 s   D023. Comparer les deux décisions et ouvrir Mesures.
+           Le relevé mal classé passe en vérification.
+ 65–80 s   Cas limites > X001. Montrer la fiche vide et le journal.
+ 80–90 s   Exporter les erreurs initiales et rappeler la limite du jeu fictif.
+
+Phrase utile
+« Une pièce demandée peut tromper le classement. TriDoc montre comment le
+résultat change lorsqu’on écarte cette mention. La décision finale reste
+traçable, et la performance initiale reste mesurable. »
+
+Pour le rendu, créer video/ si nécessaire, y placer seulement la vidéo définitive et lancer
+python3 livrer.py
+Ou bien python3 livrer.py --video "/chemin/vers/le film.mp4"
+
+Le ZIP de remise apparaît dans rendus/. Les fichiers privés d’espace_local/
+et vos essais à l’écran ne sont pas recopiés. Le ZIP est initialisé avec la
+correction D017 du scénario d’origine et les lots pédagogiques. L’enseignant
+pourra reproduire les vérifications. Contrôler également ce que montre la vidéo.

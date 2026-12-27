@@ -1,0 +1,931 @@
+{
+  "D001": {
+    "id": "D001",
+    "date_reception": "2026-11-21",
+    "provenance": "Courriel",
+    "texte_brut": "École des Cèdres\nExemple fictif\nAttestation de scolarité\nNom et prénom : Nora Exemple\nCode Massar : M000000001\nFilière : GLSID\nAnnée universitaire : 2026-2027\nLe service certifie que le dossier a été validé.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Nora Exemple",
+      "code_massar": "M000000001",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 4,
+        "Relevé": 0,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [
+          "attestation de scolarité",
+          "certifie"
+        ],
+        "Relevé": [],
+        "Convocation": []
+      },
+      "prediction_initiale": "Attestation",
+      "motif": "classé"
+    }
+  },
+  "D002": {
+    "id": "D002",
+    "date_reception": "2026-11-22",
+    "provenance": "Dépôt",
+    "texte_brut": "Institut des Dunes\nExemple fictif\nRelevé de notes\nNom complet : Ismaël Exemple\nCode Massar : M000000002\nFilière : GECSI\nAnnée universitaire : 2026-2027\nModule A   •   Note : 14/20   •   Coefficient : 2\nModule B   •   Note : 16/20   •   Coefficient : 3\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Ismaël Exemple",
+      "code_massar": "M000000002",
+      "filiere": "GECSI",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 4,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [
+          "relevé de notes",
+          "coefficient"
+        ],
+        "Convocation": []
+      },
+      "prediction_initiale": "Relevé",
+      "motif": "classé"
+    }
+  },
+  "D003": {
+    "id": "D003",
+    "date_reception": "2026-11-23",
+    "provenance": "Guichet",
+    "texte_brut": "École des Cèdres\nExemple fictif\nConvocation\nNom et prénom : Aya Exemple\nCode Massar : M000000003\nFilière : Génie industriel\nAnnée universitaire : 2026-2027\nSalle : B12\nPrésentez-vous quinze minutes avant le début.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Aya Exemple",
+      "code_massar": "M000000003",
+      "filiere": "Génie industriel",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 0,
+        "Convocation": 4
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [],
+        "Convocation": [
+          "convocation",
+          "salle"
+        ]
+      },
+      "prediction_initiale": "Convocation",
+      "motif": "classé"
+    }
+  },
+  "D004": {
+    "id": "D004",
+    "date_reception": "2026-11-24",
+    "provenance": "Courriel",
+    "texte_brut": "Institut des Dunes\nExemple fictif\nCertificat de présence\nNom complet : Samir Exemple\nCNE : M000000004\nFilière : GECSI\nAnnée universitaire : 2026-2027\nLe secrétariat certifie que le titulaire est inscrit\npour la période indiquée.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Samir Exemple",
+      "code_massar": "M000000004",
+      "filiere": "GECSI",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 3,
+        "Relevé": 0,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [
+          "est inscrit",
+          "certifie"
+        ],
+        "Relevé": [],
+        "Convocation": []
+      },
+      "prediction_initiale": "Attestation",
+      "motif": "classé"
+    }
+  },
+  "D005": {
+    "id": "D005",
+    "date_reception": "2026-11-25",
+    "provenance": "Dépôt",
+    "texte_brut": "Institut des Ormes\nExemple fictif\nBilan semestriel\nNom et prénom : Rim Exemple\nCode Massar : M000000005\nFormation : Génie industriel\nAnnée universitaire : 2026-2027\nMoyenne générale : 15/20\nCoefficient : 2\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Rim Exemple",
+      "code_massar": "M000000005",
+      "filiere": "Génie industriel",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 3,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [
+          "moyenne générale",
+          "coefficient"
+        ],
+        "Convocation": []
+      },
+      "prediction_initiale": "Relevé",
+      "motif": "classé"
+    }
+  },
+  "D006": {
+    "id": "D006",
+    "date_reception": "2026-11-26",
+    "provenance": "Guichet",
+    "texte_brut": "Institut des Dunes\nExemple fictif\nÉpreuve écrite\nNom complet : Mehdi Exemple\nCode Massar : M000000006\nFilière : GLSID\nAnnée académique : 2026-2027\nCentre d'examen : Campus Sud\nSalle : C04\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Mehdi Exemple",
+      "code_massar": "M000000006",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 0,
+        "Convocation": 3
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [],
+        "Convocation": [
+          "centre d’examen",
+          "salle"
+        ]
+      },
+      "prediction_initiale": "Convocation",
+      "motif": "classé"
+    }
+  },
+  "D007": {
+    "id": "D007",
+    "date_reception": "2026-11-27",
+    "provenance": "Courriel",
+    "texte_brut": "Institut des Ormes\nExemple fictif\nAttestation de scolarité\nNom et prénom : Lina Exemple\nCode Massar : M000000007\nFilière : Génie industriel\nAnnée universitaire : 2026-2027\nJustificatif valable pendant la période indiquée.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Lina Exemple",
+      "code_massar": "M000000007",
+      "filiere": "Génie industriel",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 3,
+        "Relevé": 0,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [
+          "attestation de scolarité"
+        ],
+        "Relevé": [],
+        "Convocation": []
+      },
+      "prediction_initiale": "Attestation",
+      "motif": "classé"
+    }
+  },
+  "D008": {
+    "id": "D008",
+    "date_reception": "2026-11-28",
+    "provenance": "Dépôt",
+    "texte_brut": "École des Cèdres\nExemple fictif\nRelevé de notes\nNom complet : Amine Exemple\nCNE : M000000008\nFilière : GLSID\nAnnée universitaire : 2026-2027\nMoyenne générale : 13/20\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Amine Exemple",
+      "code_massar": "M000000008",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 5,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [
+          "relevé de notes",
+          "moyenne générale"
+        ],
+        "Convocation": []
+      },
+      "prediction_initiale": "Relevé",
+      "motif": "classé"
+    }
+  },
+  "D009": {
+    "id": "D009",
+    "date_reception": "2026-11-29",
+    "provenance": "Guichet",
+    "texte_brut": "Institut des Ormes\nExemple fictif\nConvocation\nNom et prénom : Adam Exemple\nCode Massar : M000000009\nFilière : GECSI\nAnnée universitaire : 2026-2027\nMerci de présenter ce document à l’accueil.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Adam Exemple",
+      "code_massar": "M000000009",
+      "filiere": "GECSI",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 0,
+        "Convocation": 3
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [],
+        "Convocation": [
+          "convocation"
+        ]
+      },
+      "prediction_initiale": "Convocation",
+      "motif": "classé"
+    }
+  },
+  "D010": {
+    "id": "D010",
+    "date_reception": "2026-11-30",
+    "provenance": "Courriel",
+    "texte_brut": "École des Cèdres\nExemple fictif\nAttestation de scolarité\nNom complet : Léna Exemple\nCode Massar : M000000010\nFormation : GLSID\nAnnée universitaire : 2026-2027\nLe service certifie que le dossier a été validé.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Léna Exemple",
+      "code_massar": "M000000010",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 4,
+        "Relevé": 0,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [
+          "attestation de scolarité",
+          "certifie"
+        ],
+        "Relevé": [],
+        "Convocation": []
+      },
+      "prediction_initiale": "Attestation",
+      "motif": "classé"
+    }
+  },
+  "D011": {
+    "id": "D011",
+    "date_reception": "2026-12-01",
+    "provenance": "Dépôt",
+    "texte_brut": "Institut des Dunes\nExemple fictif\nRelevé de notes\nNom et prénom : Sami Exemple\nCode Massar : M000000011\nFilière : GECSI\nAnnée universitaire : 2026-2027\nModule A   •   Note : 14/20   •   Coefficient : 2\nModule B   •   Note : 16/20   •   Coefficient : 3\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Sami Exemple",
+      "code_massar": "M000000011",
+      "filiere": "GECSI",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 4,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [
+          "relevé de notes",
+          "coefficient"
+        ],
+        "Convocation": []
+      },
+      "prediction_initiale": "Relevé",
+      "motif": "classé"
+    }
+  },
+  "D012": {
+    "id": "D012",
+    "date_reception": "2026-12-02",
+    "provenance": "Guichet",
+    "texte_brut": "École des Cèdres\nExemple fictif\nConvocation\nNom complet : Hana Exemple\nCNE : M000000012\nFilière : Génie industriel\nAnnée académique : 2026-2027\nSalle : B12\nPrésentez-vous quinze minutes avant le début.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Hana Exemple",
+      "code_massar": "M000000012",
+      "filiere": "Génie industriel",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 0,
+        "Convocation": 4
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [],
+        "Convocation": [
+          "convocation",
+          "salle"
+        ]
+      },
+      "prediction_initiale": "Convocation",
+      "motif": "classé"
+    }
+  },
+  "D013": {
+    "id": "D013",
+    "date_reception": "2026-12-03",
+    "provenance": "Courriel",
+    "texte_brut": "Institut des Dunes\nExemple fictif\nCertificat de présence\nNom et prénom : Yassine Exemple\nCode Massar : M000000013\nFilière : GECSI\nAnnée universitaire : 2026-2027\nLe secrétariat certifie que le titulaire est inscrit\npour la période indiquée.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Yassine Exemple",
+      "code_massar": "M000000013",
+      "filiere": "GECSI",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 3,
+        "Relevé": 0,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [
+          "est inscrit",
+          "certifie"
+        ],
+        "Relevé": [],
+        "Convocation": []
+      },
+      "prediction_initiale": "Attestation",
+      "motif": "classé"
+    }
+  },
+  "D014": {
+    "id": "D014",
+    "date_reception": "2026-12-04",
+    "provenance": "Dépôt",
+    "texte_brut": "Institut des Ormes\nExemple fictif\nBilan semestriel\nNom complet : Sofia Exemple\nFilière : Génie industriel\nAnnée universitaire : 2026-2027\nMoyenne générale : 15/20\nCoefficient : 2\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Sofia Exemple",
+      "code_massar": null,
+      "filiere": "Génie industriel",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [
+      "Champs manquant : code_massar"
+    ],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 3,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [
+          "moyenne générale",
+          "coefficient"
+        ],
+        "Convocation": []
+      },
+      "prediction_initiale": "Relevé",
+      "motif": "classé"
+    }
+  },
+  "D015": {
+    "id": "D015",
+    "date_reception": "2026-12-05",
+    "provenance": "Guichet",
+    "texte_brut": "Institut des Dunes\nExemple fictif\nÉpreuve écrite\nNom et prénom : Ilyas Exemple\nCode Massar : M000000015\nFormation : GLSID\nAnnée universitaire : 2026-2027\nCentre d'examen : Campus Sud\nSalle : C04\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Ilyas Exemple",
+      "code_massar": "M000000015",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 0,
+        "Convocation": 3
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [],
+        "Convocation": [
+          "centre d’examen",
+          "salle"
+        ]
+      },
+      "prediction_initiale": "Convocation",
+      "motif": "classé"
+    }
+  },
+  "D016": {
+    "id": "D016",
+    "date_reception": "2026-12-06",
+    "provenance": "Courriel",
+    "texte_brut": "Institut des Ormes\nExemple fictif\nAttestation de scolarité\nNom complet : Yasmine Exemple\nCNE : M000000016\nFilière : Génie industriel\nAnnée universitaire : 2026-2027\nJustificatif valable pendant la période indiquée.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Yasmine Exemple",
+      "code_massar": "M000000016",
+      "filiere": "Génie industriel",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 3,
+        "Relevé": 0,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [
+          "attestation de scolarité"
+        ],
+        "Relevé": [],
+        "Convocation": []
+      },
+      "prediction_initiale": "Attestation",
+      "motif": "classé"
+    }
+  },
+  "D017": {
+    "id": "D017",
+    "date_reception": "2026-12-07",
+    "provenance": "Dépôt",
+    "texte_brut": "École des Cèdres\nExemple fictif\nConvocation\nNom et prénom : Salma Exemple\nCode Massar : M000000017\nFilière : GLSID\nAnnée universitaire : 2026-2027\nPrésentez-vous le 28/12 à 08 h 30 en B12.\nPièce à fournir : attestation de scolarité\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Salma Exemple",
+      "code_massar": "M000000017",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 3,
+        "Relevé": 0,
+        "Convocation": 3
+      },
+      "indices": {
+        "Attestation": [
+          "attestation de scolarité"
+        ],
+        "Relevé": [],
+        "Convocation": [
+          "convocation"
+        ]
+      },
+      "prediction_initiale": "à vérifier",
+      "motif": "égalité"
+    }
+  },
+  "D018": {
+    "id": "D018",
+    "date_reception": "2026-12-08",
+    "provenance": "Guichet",
+    "texte_brut": "Institut des Ormes\nExemple fictif\nRelevé de notes\nNom complet : Adil Exemple\nCode Massar : M000000018\nFilière : GECSI\nAnnée académique : 2026-2027\nMoyenne générale : 13/20\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Adil Exemple",
+      "code_massar": "M000000018",
+      "filiere": "GECSI",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 5,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [
+          "relevé de notes",
+          "moyenne générale"
+        ],
+        "Convocation": []
+      },
+      "prediction_initiale": "Relevé",
+      "motif": "classé"
+    }
+  },
+  "D019": {
+    "id": "D019",
+    "date_reception": "2026-12-09",
+    "provenance": "Courriel",
+    "texte_brut": "École des Cèdres\nExemple fictif\nAttestation de scolarité\nNom et prénom : Amina Exemple\nCode Massar : M000000019\nFilière : GLSID\nAnnée universitaire : 2026-2027\nLe service certifie que le dossier a été validé.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Amina Exemple",
+      "code_massar": "M000000019",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 4,
+        "Relevé": 0,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [
+          "attestation de scolarité",
+          "certifie"
+        ],
+        "Relevé": [],
+        "Convocation": []
+      },
+      "prediction_initiale": "Attestation",
+      "motif": "classé"
+    }
+  },
+  "D020": {
+    "id": "D020",
+    "date_reception": "2026-12-10",
+    "provenance": "Dépôt",
+    "texte_brut": "Institut des Dunes\nExemple fictif\nRelevé de notes\nNom complet : Badr Exemple\nCNE : M000000020\nFormation : GECSI\nAnnée universitaire : 2026-2027\nModule A   •   Note : 14/20   •   Coefficient : 2\nModule B   •   Note : 16/20   •   Coefficient : 3\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Badr Exemple",
+      "code_massar": "M000000020",
+      "filiere": "GECSI",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 4,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [
+          "relevé de notes",
+          "coefficient"
+        ],
+        "Convocation": []
+      },
+      "prediction_initiale": "Relevé",
+      "motif": "classé"
+    }
+  },
+  "D021": {
+    "id": "D021",
+    "date_reception": "2026-12-11",
+    "provenance": "Guichet",
+    "texte_brut": "École des Cèdres\nExemple fictif\nInvitation à une épreuve\nNom et prénom : Asma Exemple\nCode Massar : M000000021\nFilière : Génie industriel\nAnnée universitaire : 2026-2027\nPrésentez-vous en salle B12 à 10 h.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Asma Exemple",
+      "code_massar": "M000000021",
+      "filiere": "Génie industriel",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 0,
+        "Convocation": 1
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [],
+        "Convocation": [
+          "salle"
+        ]
+      },
+      "prediction_initiale": "à vérifier",
+      "motif": "score insuffisant"
+    }
+  },
+  "D022": {
+    "id": "D022",
+    "date_reception": "2026-12-12",
+    "provenance": "Courriel",
+    "texte_brut": "Institut des Dunes\nExemple fictif\nCertificat de présence\nNom complet : Taha Exemple\nCode Massar : M000000022\nFilière : GECSI\nAnnée universitaire : 2026-2027\nLe secrétariat certifie que le titulaire est inscrit\npour la période indiquée.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Taha Exemple",
+      "code_massar": "M000000022",
+      "filiere": "GECSI",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 3,
+        "Relevé": 0,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [
+          "est inscrit",
+          "certifie"
+        ],
+        "Relevé": [],
+        "Convocation": []
+      },
+      "prediction_initiale": "Attestation",
+      "motif": "classé"
+    }
+  },
+  "D023": {
+    "id": "D023",
+    "date_reception": "2026-12-13",
+    "provenance": "Dépôt",
+    "texte_brut": "Institut des Ormes\nExemple fictif\nRésultats semestriels\nNom et prénom : Omar Exemple\nCode Massar : M000000023\nFilière : Génie industriel\nAnnée universitaire : 2026-2027\nMoyenne générale : 12/20\nDossier à compléter par une attestation de scolarité.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Omar Exemple",
+      "code_massar": "M000000023",
+      "filiere": "Génie industriel",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 3,
+        "Relevé": 2,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [
+          "attestation de scolarité"
+        ],
+        "Relevé": [
+          "moyenne générale"
+        ],
+        "Convocation": []
+      },
+      "prediction_initiale": "Attestation",
+      "motif": "classé"
+    }
+  },
+  "D024": {
+    "id": "D024",
+    "date_reception": "2026-12-14",
+    "provenance": "Guichet",
+    "texte_brut": "Institut des Dunes\nExemple fictif\nÉpreuve écrite\nNom complet : Sarah Exemple\nCNE : M000000024\nFilière : GLSID\nAnnée académique : 2026-2027\nCentre d'examen : Campus Sud\nSalle : C04\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Sarah Exemple",
+      "code_massar": "M000000024",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 0,
+        "Convocation": 3
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [],
+        "Convocation": [
+          "centre d’examen",
+          "salle"
+        ]
+      },
+      "prediction_initiale": "Convocation",
+      "motif": "classé"
+    }
+  },
+  "D025": {
+    "id": "D025",
+    "date_reception": "2026-12-15",
+    "provenance": "Courriel",
+    "texte_brut": "Institut des Ormes\nExemple fictif\nJustificatif de scolarité\nNom et prénom : Ali Exemple\nCode Massar : M000000025\nFormation : Génie industriel\nAnnée universitaire : 2026-2027\nLe service certifie la validité de votre inscription.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Ali Exemple",
+      "code_massar": "M000000025",
+      "filiere": "Génie industriel",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 1,
+        "Relevé": 0,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [
+          "certifie"
+        ],
+        "Relevé": [],
+        "Convocation": []
+      },
+      "prediction_initiale": "à vérifier",
+      "motif": "score insuffisant"
+    }
+  },
+  "D026": {
+    "id": "D026",
+    "date_reception": "2026-12-16",
+    "provenance": "Dépôt",
+    "texte_brut": "École des Cèdres\nExemple fictif\nRelevé de notes\nNom complet : Dina Exemple\nCode Massar : M000000026\nFilière : GLSID\nAnnée universitaire : 2026-2027\nMoyenne générale : 13/20\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Dina Exemple",
+      "code_massar": "M000000026",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 5,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [
+          "relevé de notes",
+          "moyenne générale"
+        ],
+        "Convocation": []
+      },
+      "prediction_initiale": "Relevé",
+      "motif": "classé"
+    }
+  },
+  "D027": {
+    "id": "D027",
+    "date_reception": "2026-12-17",
+    "provenance": "Guichet",
+    "texte_brut": "Institut des Ormes\nExemple fictif\nConvocation\nNom et prénom : Sana Exemple\nCode Massar : M000000027\nFilière : GECSI\nAnnée universitaire : 2026-2027\nMerci de présenter ce document à l’accueil.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Sana Exemple",
+      "code_massar": "M000000027",
+      "filiere": "GECSI",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 0,
+        "Convocation": 3
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [],
+        "Convocation": [
+          "convocation"
+        ]
+      },
+      "prediction_initiale": "Convocation",
+      "motif": "classé"
+    }
+  },
+  "D028": {
+    "id": "D028",
+    "date_reception": "2026-12-18",
+    "provenance": "Courriel",
+    "texte_brut": "École des Cèdres\nExemple fictif\nAttestation de scolarité\nNom complet : Anas Exemple\nCNE : M000000028\nFilière : GLSID\nAnnée universitaire : 2026-2027\nLe service certifie que le dossier a été validé.\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Anas Exemple",
+      "code_massar": "M000000028",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 4,
+        "Relevé": 0,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [
+          "attestation de scolarité",
+          "certifie"
+        ],
+        "Relevé": [],
+        "Convocation": []
+      },
+      "prediction_initiale": "Attestation",
+      "motif": "classé"
+    }
+  },
+  "D029": {
+    "id": "D029",
+    "date_reception": "2026-12-19",
+    "provenance": "Dépôt",
+    "texte_brut": "Institut des Dunes\nExemple fictif\nRelevé de notes\nNom et prénom : Nabil Exemple\nCode Massar : M000000029\nFilière : GECSI\nAnnée universitaire : 2026-2027\nModule A   •   Note : 14/20   •   Coefficient : 2\nModule B   •   Note : 16/20   •   Coefficient : 3\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Nabil Exemple",
+      "code_massar": "M000000029",
+      "filiere": "GECSI",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 4,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [
+          "relevé de notes",
+          "coefficient"
+        ],
+        "Convocation": []
+      },
+      "prediction_initiale": "Relevé",
+      "motif": "classé"
+    }
+  },
+  "D030": {
+    "id": "D030",
+    "date_reception": "2026-12-20",
+    "provenance": "Guichet",
+    "texte_brut": "École des Cèdres\nExemple fictif\nConvocation\nNom complet : Imane Exemple\nCode Massar : M000000030\nFormation : Génie industriel\nAnnée académique : 2026-2027\nCentre d’examen : Campus Nord\nSalle : T24\n",
+    "source": "transcription",
+    "champs": {
+      "nom": "Imane Exemple",
+      "code_massar": "M000000030",
+      "filiere": "Génie industriel",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 0,
+        "Convocation": 6
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [],
+        "Convocation": [
+          "convocation",
+          "centre d’examen",
+          "salle"
+        ]
+      },
+      "prediction_initiale": "Convocation",
+      "motif": "classé"
+    }
+  }
+}

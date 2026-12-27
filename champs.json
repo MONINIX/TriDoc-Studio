@@ -1,0 +1,6 @@
+{
+    "nom": ["Nom et prénom", "Nom complet"],
+    "code_massar": ["Code Massar", "CNE"],
+    "filiere": ["Filière", "Formation"],
+    "annee_universitaire": ["Année universitaire", "Année académique"]
+}

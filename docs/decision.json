@@ -1,0 +1,6 @@
+{
+  "scores": {"Attestation": 3, "Relevé": 0, "Convocation": 3},
+  "indices": {"Attestation": ["attestation de scolarité"], "Relevé": [], "Convocation": ["convocation"]},
+  "prediction_initiale": "à vérifier",
+  "motif": "égalité"
+}

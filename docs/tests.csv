@@ -1,0 +1,13 @@
+id,responsable,type,entree,attendu,obtenu,statut
+T01,Issam,Normal,Lot demo et fiche D017,30 documents et format de référence correct,,À exécuter
+T02,Oussama,Normal,D001,Attestation 4 points,,À exécuter
+T03,Oussama,Normal,D002 avec coefficient répété,Relevé 4 points,,À exécuter
+T04,Oussama,Normal,Deux corrections puis relecture D017,Original intact et historique enregistré,,À exécuter
+T05,Issam,Limite,X001 vide,Fiche accessible avec alerte,,À exécuter
+T06,Oussama,Limite,D017,Égalité à 3 points et vérification,,À exécuter
+T07,Oussama,Limite,Texte vide et seuil et accents,Décisions au seuil et mots entiers,,À exécuter
+T08,Issam,Limite,Alias et CNE absent,Une alerte et trois champs lisibles,,À exécuter
+T09,Issam,Erreur,Doublon en ligne 3,Une ligne refusée avec motif,,À exécuter
+T10,Issam,Erreur,Date 2026-02-31,Ligne 3 rejetée avec motif,,À exécuter
+T11,Issam,Erreur,Image absente en mode OCR,Transcription de secours signalée,,À exécuter
+T12,Oussama,Limite,Lot sans classement puis lot vide,Taux corrects et aucune division par zéro,,À exécuter

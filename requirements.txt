@@ -1,0 +1,3 @@
+# Python >= 3.10. Aucune dépendance à installer avec pip.
+# Tesseract (fra) et Poppler sont des outils système facultatifs.
+# Lancer python3 requirements.py pour vérifier l'environnement.

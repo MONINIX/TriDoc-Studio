@@ -1,0 +1,18 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>TriDoc · $titre</title>
+<style>
+*{box-sizing:border-box}body{margin:auto;max-width:1150px;padding:32px 4vw 65px;background:#f3f6f5;color:#142f36;font:15px/1.55 system-ui,sans-serif}header{display:flex;justify-content:space-between;padding-bottom:14px;border-bottom:1px solid #b9cccc;font-size:14px}header b{color:#05675a}h1{font:600 38px Georgia;margin:28px 0 6px}h2{font-size:17px;margin:0 0 15px}h3{font-size:14px}p{color:#476069;margin:4px 0 18px}.ind,.grille{display:grid;gap:14px}.ind{grid-template-columns:repeat(3,1fr);margin:25px 0 14px}.ind>div,article,details{padding:18px 20px;border:1px solid #d8e3e1;border-radius:12px;background:#fff;min-width:0}.ind strong{display:block;font-size:26px;line-height:1.5;color:#076d5c}.grille{grid-template-columns:2fr 3fr}article{overflow:auto}.bar{display:grid;align-items:center;grid-template-columns:106px auto 23px;gap:8px;padding:5px 0}meter{width:100%;height:19px}meter::-webkit-meter-optimum-value{background:#187864}table{border-collapse:collapse;width:100%;font-size:12px}td,th{text-align:center;padding:8px 4px;border-bottom:1px solid #d8e3e1}th:first-child{text-align:left}.bon{background:#d7f3e9;color:#125446;font-weight:bold}.autre{background:#fff2d9;color:#994d00}.filtres{margin:24px 0 13px;display:flex;flex-wrap:wrap;align-items:center;gap:10px}select,input{font:inherit;max-width:100%;background:white;color:inherit;border:1px solid #bdced2;border-radius:6px;padding:8px 11px}details{margin:9px 0;padding:14px 19px}summary{cursor:pointer;font-weight:600}summary b{float:right;color:#075d54;font-weight:500}pre{font:14px/1.65 monospace;white-space:pre-wrap;overflow-wrap:anywhere;background:#f3f6f5;padding:16px;border-radius:8px}dl{display:grid;grid-template-columns:1fr 1fr}dd{margin:0;font-weight:bold}.alerte{color:#994d00}details[open] summary{margin-bottom:15px}small{color:#4d666c}@media(max-width:860px){.grille,.ind{grid-template-columns:1fr}summary b{float:none;display:block}h1{font-size:30px}header{flex-wrap:wrap}}
+</style></head><body>
+<header><b>TriDoc &nbsp; / &nbsp; $titre</b><span>Issam &amp; Oussama &nbsp; · &nbsp; Données fictives</span></header>
+<h1>Contrôle des documents</h1>
+<p>$nombre fiches · $evalues évaluées · $classes classées automatiquement · $justes justes · $nb_erreurs erreurs</p>
+<div class="ind">$cartes</div>
+<div class="grille"><article><h2>Décisions initiales · documents</h2>$barres</article><article><h2>Référence et prédiction · documents</h2>
+<table><thead><tr><th>Référence</th>$entetes</tr></thead><tbody>$table</tbody></table></article></div>
+<p><small>Anomalies de référence hors calcul · $anomalies. Les graphiques couvrent tout le lot avant correction.</small></p>
+<div class="filtres"><input id="q" aria-label="Rechercher un identifiant" placeholder="Identifiant, ex. D017"><select id="cat" aria-label="Décision initiale"><option value="">Toutes les décisions</option>$options</select><span id="n"></span></div>
+<main>$dossiers</main>
+<script>
+const q=document.getElementById('q'),cat=document.getElementById('cat');
+function filtre(){let n=0;for(let f of document.querySelectorAll('details')){f.hidden=!f.dataset.id.includes(q.value.trim().toLowerCase())||(cat.value!==''&&cat.value!==f.dataset.cat);if(!f.hidden)n++}document.getElementById('n').textContent=n?n+' / $nombre':'Aucun résultat'}
+q.oninput=cat.onchange=filtre;filtre();
+</script></body></html>

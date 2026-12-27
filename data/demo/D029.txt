@@ -1,0 +1,9 @@
+Institut des Dunes
+Exemple fictif
+Relevé de notes
+Nom et prénom : Nabil Exemple
+Code Massar : M000000029
+Filière : GECSI
+Année universitaire : 2026-2027
+Module A   •   Note : 14/20   •   Coefficient : 2
+Module B   •   Note : 16/20   •   Coefficient : 3

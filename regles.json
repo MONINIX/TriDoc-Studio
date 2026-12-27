@@ -1,0 +1,10 @@
+{
+    "seuil": 3,
+    "categories": {
+      "Attestation": {"attestation de scolarité": 3, "est inscrit": 2,
+                      "certifie": 1},
+      "Relevé": {"relevé de notes": 3, "moyenne générale": 2,
+                 "coefficient": 1},
+      "Convocation": {"convocation": 3, "centre d’examen": 2, "salle": 1}
+    }
+}

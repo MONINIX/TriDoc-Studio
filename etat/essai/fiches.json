@@ -1,0 +1,161 @@
+{
+  "D001": {
+    "id": "D001",
+    "date_reception": "2026-12-20",
+    "provenance": "Scolarité",
+    "texte_brut": "ATTESTATION DE SCOLARITÉ\nLe service certifie\nNom et prénom : Salma Exemple\nCode Massar : M000000001\nFilière : GLSID\nAnnée universitaire : 2026-2027",
+    "source": "transcription",
+    "champs": {
+      "nom": "Salma Exemple",
+      "code_massar": "M000000001",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 4,
+        "Relevé": 0,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [
+          "attestation de scolarité",
+          "certifie"
+        ],
+        "Relevé": [],
+        "Convocation": []
+      },
+      "prediction_initiale": "Attestation",
+      "motif": "classé"
+    }
+  },
+  "D002": {
+    "id": "D002",
+    "date_reception": "2026-12-20",
+    "provenance": "Scolarité",
+    "texte_brut": "RELEVÉ DE NOTES\nCoefficient : 2\nCoefficient : 3\nNom et prénom : Salma Exemple\nCode Massar : M000000002\nFilière : GLSID\nAnnée universitaire : 2026-2027",
+    "source": "transcription",
+    "champs": {
+      "nom": "Salma Exemple",
+      "code_massar": "M000000002",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 4,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [
+          "relevé de notes",
+          "coefficient"
+        ],
+        "Convocation": []
+      },
+      "prediction_initiale": "Relevé",
+      "motif": "classé"
+    }
+  },
+  "D003": {
+    "id": "D003",
+    "date_reception": "2026-12-20",
+    "provenance": "Scolarité",
+    "texte_brut": "CONVOCATION\nSalle : B12\nNom et prénom : Salma Exemple\nCode Massar : M000000003\nFilière : GLSID\nAnnée universitaire : 2026-2027",
+    "source": "transcription",
+    "champs": {
+      "nom": "Salma Exemple",
+      "code_massar": "M000000003",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 0,
+        "Convocation": 4
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [],
+        "Convocation": [
+          "convocation",
+          "salle"
+        ]
+      },
+      "prediction_initiale": "Convocation",
+      "motif": "classé"
+    }
+  },
+  "D017": {
+    "id": "D017",
+    "date_reception": "2026-12-20",
+    "provenance": "Scolarité",
+    "texte_brut": "CONVOCATION\nPièce à fournir : attestation de scolarité\nNom et prénom : Salma Exemple\nCode Massar : M000000017\nFilière : GLSID\nAnnée universitaire : 2026-2027",
+    "source": "transcription",
+    "champs": {
+      "nom": "Salma Exemple",
+      "code_massar": "M000000017",
+      "filiere": "GLSID",
+      "annee_universitaire": "2026-2027"
+    },
+    "alertes": [],
+    "decision": {
+      "scores": {
+        "Attestation": 3,
+        "Relevé": 0,
+        "Convocation": 3
+      },
+      "indices": {
+        "Attestation": [
+          "attestation de scolarité"
+        ],
+        "Relevé": [],
+        "Convocation": [
+          "convocation"
+        ]
+      },
+      "prediction_initiale": "à vérifier",
+      "motif": "égalité"
+    }
+  },
+  "X001": {
+    "id": "X001",
+    "date_reception": "2026-12-20",
+    "provenance": "Scolarité",
+    "texte_brut": "",
+    "source": "transcription",
+    "champs": {
+      "nom": null,
+      "code_massar": null,
+      "filiere": null,
+      "annee_universitaire": null
+    },
+    "alertes": [
+      "document vide",
+      "Champs manquant : nom",
+      "Champs manquant : code_massar",
+      "Champs manquant : filiere",
+      "Champs manquant : annee_universitaire"
+    ],
+    "decision": {
+      "scores": {
+        "Attestation": 0,
+        "Relevé": 0,
+        "Convocation": 0
+      },
+      "indices": {
+        "Attestation": [],
+        "Relevé": [],
+        "Convocation": []
+      },
+      "prediction_initiale": "à vérifier",
+      "motif": "document vide"
+    }
+  }
+}

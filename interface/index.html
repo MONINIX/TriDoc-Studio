@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#ffffff">
+  <title>TriDoc · Atelier de vérification</title>
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='2' y='4' width='22' height='27' rx='4' fill='%239bb4ff'/%3E%3Crect x='8' y='1' width='22' height='27' rx='4' fill='%232451ce'/%3E%3Cpath d='M13 14l4 4 8-8' stroke='white' fill='none' stroke-width='2.5'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+  <script defer src="/bureau.js"></script>
+</head>
+<body>
+  <header>
+    <div class="workspace">
+      <div class="brand">
+        <svg viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <rect x="2" y="5" width="22" height="26" rx="4" fill="#9bb4ff"/>
+          <rect x="8" y="1" width="22" height="26" rx="4" fill="currentColor"/>
+          <path d="m13.5 14 3.6 3.6L25 10" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        TriDoc
+      </div>
+      <div class="switcher">
+        <label for="lot" id="folder"></label>
+        <select id="lot" aria-label="Lot de documents">
+          <option value="perso">Mes documents</option>
+          <option value="demo" selected>Démonstration</option>
+          <option value="essai">Cas limites</option>
+        </select>
+        <svg width="15" height="15" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+          <path d="m4 6 4 4 4-4" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+      </div>
+    </div>
+    <nav id="nav" aria-label="Navigation principale"></nav>
+    <div class="actions">
+      <button class="btn" id="exporter" aria-label="Exporter" title="Exporter"></button>
+      <button class="btn primary" id="importer" aria-label="Importer" title="Importer"></button>
+    </div>
+  </header>
+  <main id="app"><p class="nores">Ouverture de l’atelier…</p></main>
+  <dialog id="modal" aria-labelledby="modalTitle"></dialog>
+  <div role="status" id="toast" hidden></div>
+</body>
+</html>

@@ -1,0 +1,9 @@
+Institut des Ormes
+Exemple fictif
+Bilan semestriel
+Nom et prénom : Rim Exemple
+Code Massar : M000000005
+Formation : Génie industriel
+Année universitaire : 2026-2027
+Moyenne générale : 15/20
+Coefficient : 2

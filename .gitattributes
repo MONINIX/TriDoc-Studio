@@ -1,0 +1,5 @@
+* text=auto
+# Les tests comparent les transcriptions brutes à des chaînes JSON avec LF.
+data/**/*.txt text eol=lf
+*.png binary
+*.ttf binary
