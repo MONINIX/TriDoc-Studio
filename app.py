@@ -5,7 +5,7 @@ import json
 from html import escape
 from pathlib import Path
 
-from commun import RACINE, ATTENTE, config, enregistrer
+from commun import RACINE, ATTENTE, config, enregistrer, securiser_cellule
 from lecture import importer_lot, lire_document
 from classement import classer
 from revisions import historique, vue_courante, corriger
@@ -16,7 +16,8 @@ def ecrire_csv(path, cles, lignes):
     with path.open("w", encoding="utf-8-sig", newline="") as fichier:
         writer = csv.DictWriter(fichier, fieldnames=cles)
         writer.writeheader()
-        writer.writerows(lignes)
+        for ligne in lignes:
+            writer.writerow({k: securiser_cellule(ligne.get(k)) for k in cles})
 
 
 def afficher(b, fiches, journal, lieu, titre):
